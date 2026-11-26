@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="BERNARD GEAR - Gaming gear online ordering system">
+
+    <meta name="theme-color" content="#090c12" id="theme-color-meta">
+
+    <title>BERNARD GEAR — Play at Your Peak</title>
+
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+  
+    <link rel="stylesheet" href="test.css">
+
+  
+    <script src="test.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="announcement">
+        <span>LEVEL UP YOUR SETUP</span>
+        <span>Free delivery on orders over PHP 3,500</span>
+    </div>
+
+    <header class="site-header">
+
+        <a class="brand" href="#main" aria-label="BERNARD GEAR">
+
+            <span class="brand-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" focusable="false">
+                    <path
+                        d="M10 10h12a6 6 0 0 1 5.7 4.1l1.2 3.7a4 4 0 0 1-6.1 4.5l-3.1-2.1h-7.4l-3.1 2.1a4 4 0 0 1-6.1-4.5l1.2-3.7A6 6 0 0 1 10 10Z" />
+                    <path d="M10 13v6m-3-3h6m8-1h.01M24 17h.01" />
+                </svg>
+            </span>
+
+            <span>
+                LEVEL UP
+                <span class="brand-sub">GEAR</span>
+            </span>
+
+        </a>
+
+
+        <nav class="primary-nav" aria-label="Main navigation">
+
+            <a href="#products">Shop Gear</a>
+
+            <a href="#why-level-up">Why Level Up</a>
+
+            <a href="#records">Orders</a>
+
+            <a href="#support">Support</a>
+
+        </nav>
+
+
+        <!-- Theme -->
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Use light mode" aria-pressed="true">
+            <span id="theme-icon" aria-hidden="true">☾</span>
+            <span id="theme-label">Dark mode</span>
+        </button>
+
+
+        <!-- Cart -->
+        <button class="cart-trigger" id="open-cart" type="button" aria-label="Open shopping cart, 0 items">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 2-1.6L22 8H6" />
+                <circle cx="10" cy="20" r="1" />
+                <circle cx="18" cy="20" r="1" />
+            </svg>
+
+            <span>Cart</span>
+
+            <span class="cart-count" id="cart-count">0</span>
+
+        </button>
+
+    </header>
+
+
+
+    <main id="main">
+
+
+        <section class="hero">
+
+            <div class="hero-copy">
+
+                <p class="eyebrow">
+                    <span class="live-dot"></span>
+                    BUILT FOR YOUR NEXT WIN
+                </p>
+
+                <h1>
+                    Bernard gear.<br>
+                    <span>Better plays.</span>
+                </h1>
+
+                <p class="hero-intro">
+                    Find the gear that feels right, performs when it matters,
+                    and makes every session your own.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a class="button button-primary" href="#products">
+                        Shop the collection
+                        <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <span class="hero-delivery">
+                        Free delivery over PHP 3,500
+                    </span>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="hero-art">
+
+                <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1200&q=85"
+                    alt="Gaming desk setup with monitor and keyboard">
+
+                <div class="hero-art-label">
+                    <span>THE PLAYER ONE SETUP</span>
+                    <strong>Find your edge.</strong>
+                </div>
+
+                <span class="hero-art-index">
+                    01 — 04
+                </span>
+
+                <span class="hero-orbit" aria-hidden="true"></span>
+
+            </div>
+
+        </section>
+
+
+        <section class="value-strip" aria-label="Shopping benefits">
+
+            <div>
+                <span class="value-icon" aria-hidden="true">↗</span>
+
+                <span>
+                    <strong>Fast local delivery</strong>
+                    <small>Free over PHP 3,500</small>
+                </span>
+            </div>
+
+
+            <div>
+                <span class="value-icon" aria-hidden="true">◇</span>
+
+                <span>
+                    <strong>Player-approved picks</strong>
+                    <small>Selected for performance</small>
+                </span>
+            </div>
+
+
+            <div>
+                <span class="value-icon" aria-hidden="true">⌁</span>
+
+                <span>
+                    <strong>Easygoing support</strong>
+                    <small>Here when you need us</small>
+                </span>
+            </div>
+
+        </section>
+
+        <section class="shop-section" id="products">
+
+            <div class="section-top">
+
+                <div>
+
+                    <p class="eyebrow">
+                        YOUR NEXT FAVORITE
+                    </p>
+
+                    <h2>
+                        Gear up.
+                    </h2>
+
+                </div>
+
+                <p class="section-description">
+                    Thoughtful picks for sharper aim, cleaner comms,
+                    and more comfortable sessions.
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH -->
+            <div class="search-wrapper">
+
+                <label for="product-search">
+                    Search gear
+                </label>
+
+                <input type="search" id="product-search" placeholder="Search products..." autocomplete="off">
+
+            </div>
+
+
+        
+            <div class="shop-toolbar">
+
+                <div class="category-filters" role="group" aria-label="Filter products by category">
+
+                    <button class="filter-button is-active" type="button" data-category="all" aria-pressed="true">
+                        All gear
+                    </button>
+
+                    <button class="filter-button" type="button" data-category="mouse" aria-pressed="false">
+                        Mice
+                    </button>
+
+                    <button class="filter-button" type="button" data-category="keyboard" aria-pressed="false">
+                        Keyboards
+                    </button>
+
+                    <button class="filter-button" type="button" data-category="audio" aria-pressed="false">
+                        Audio
+                    </button>
+
+                    <button class="filter-button" type="button" data-category="controller" aria-pressed="false">
+                        Controllers
+                    </button>
+
+                    <button class="filter-button" type="button" data-category="accessory" aria-pressed="false">
+                        Accessories
+                    </button>
+
+                </div>
+
+
+                <span class="product-count" id="product-count" aria-live="polite"></span>
+
+            </div>
+
+
+            <p class="store-message" id="store-message" role="status" aria-live="polite" hidden></p>
+
+
+            <!-- PRODUCT GRID -->
+            <div class="product-grid" id="product-grid" aria-live="polite"></div>
+
+        </section>
+
+
+        <section class="feature-banner" id="why-level-up">
+
+            <div class="feature-mark" aria-hidden="true">
+                LVL<span>↑</span>
+            </div>
+
+            <div class="feature-copy">
+
+                <p class="eyebrow">
+                    LESS SCROLLING. MORE PLAYING.
+                </p>
+
+                <h2>
+                    Your setup should<br>
+                    work as hard as you do.
+                </h2>
+
+                <p>
+                    Skip the spec overload. We keep the collection focused
+                    on comfortable, reliable gear that earns its spot on your desk.
+                </p>
+
+            </div>
+
+            <a class="button button-outline" href="#products">
+                Explore all gear
+                <span aria-hidden="true">↗</span>
+            </a>
+
+        </section>
+
+
+        <section class="records-section" id="records">
+
+            <div class="section-top">
+
+                <div>
+
+                    <p class="eyebrow">
+                        TRANSACTION MANAGEMENT
+                    </p>
+
+                    <h2>
+                        Order records.
+                    </h2>
+
+                </div>
+
+                <p class="section-description">
+                    View, search, update, cancel, or delete saved orders.
+                </p>
+
+            </div>
+
+
+            <div class="records-toolbar">
+
+                <div class="form-group">
+
+                    <label for="order-search">
+                        Search orders
+                    </label>
+
+                    <input type="search" id="order-search" placeholder="Search reference or customer...">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="order-status-filter">
+                        Filter status
+                    </label>
+
+                    <select id="order-status-filter">
+
+                        <option value="all">
+                            All statuses
+                        </option>
+
+                        <option value="Pending">
+                            Pending
+                        </option>
+
+                        <option value="Processing">
+                            Processing
+                        </option>
+
+                        <option value="Shipped">
+                            Shipped
+                        </option>
+
+                        <option value="Completed">
+                            Completed
+                        </option>
+
+                        <option value="Cancelled">
+                            Cancelled
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <p id="records-message" class="store-message" role="status" aria-live="polite"></p>
+
+
+            <div class="records-container" id="records-container"></div>
+
+        </section>
+
+        <section class="help-section" id="support">
+
+            <div>
+
+                <p class="eyebrow">
+                    ABOUT / HELP
+                </p>
+
+                <h2>
+                    How Level Up Gear works.
+                </h2>
+
+            </div>
+
+
+            <div class="help-grid">
+
+                <article>
+                    <span>01</span>
+
+                    <h3>
+                        Browse
+                    </h3>
+
+                    <p>
+                        Browse the available gaming products and filter
+                        them by category or search by name.
+                    </p>
+                </article>
+
+
+                <article>
+                    <span>02</span>
+
+                    <h3>
+                        Add to cart
+                    </h3>
+
+                    <p>
+                        Add products to your cart and change quantities
+                        before placing your order.
+                    </p>
+                </article>
+
+
+                <article>
+                    <span>03</span>
+
+                    <h3>
+                        Submit order
+                    </h3>
+
+                    <p>
+                        Enter your customer information and submit the
+                        validated order form.
+                    </p>
+                </article>
+
+
+                <article>
+                    <span>04</span>
+
+                    <h3>
+                        Manage
+                    </h3>
+
+                    <p>
+                        Use Order Records to search, update status,
+                        cancel, or delete saved transactions.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <footer class="site-footer" id="footer">
+
+        <a class="brand footer-brand" href="#main" aria-label="Level Up Gear home">
+
+            <span class="brand-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" focusable="false">
+                    <path
+                        d="M10 10h12a6 6 0 0 1 5.7 4.1l1.2 3.7a4 4 0 0 1-6.1 4.5l-3.1-2.1h-7.4l-3.1 2.1a4 4 0 0 1-6.1-4.5l1.2-3.7A6 6 0 0 1 10 10Z" />
+                    <path d="M10 13v6m-3-3h6m8-1h.01M24 17h.01" />
+                </svg>
+            </span>
+
+            <span>
+                LEVEL UP
+                <span class="brand-sub">GEAR</span>
+            </span>
+
+        </a>
+
+
+        <p>
+            Good gear. Good games. Good times.
+        </p>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © <span id="year"></span> Level Up Gear
+            </span>
+
+            <span>
+                Demo storefront · Payments not connected
+            </span>
+
+            <a href="#main">
+                Back to top ↑
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+
+
+
+    <aside class="cart-panel" id="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title"
+        aria-hidden="true">
+
+        <div class="cart-header">
+
+            <div>
+
+                <p class="eyebrow">
+                    YOUR LOADOUT
+                </p>
+
+                <h2 id="cart-title">
+                    Shopping cart
+                </h2>
+
+            </div>
+
+            <button class="icon-button" id="close-cart" type="button" aria-label="Close shopping cart">
+                ×
+            </button>
+
+        </div>
+
+
+        <div class="cart-items" id="cart-items"></div>
+
+
+        <div class="cart-empty" id="cart-empty">
+
+            <span aria-hidden="true">
+                ⌁
+            </span>
+
+            <h3>
+                Your cart is waiting.
+            </h3>
+
+            <p>
+                Pick out some gear and it’ll show up here.
+            </p>
+
+            <button class="button button-outline" id="continue-shopping" type="button">
+                Continue shopping
+            </button>
+
+        </div>
+
+
+        <div class="cart-footer" id="cart-footer">
+
+            <div class="cart-subtotal">
+
+                <span>
+                    Subtotal
+                </span>
+
+                <strong id="cart-subtotal">
+                    PHP 0
+                </strong>
+
+            </div>
+
+
+            <p class="cart-disclaimer">
+                Demo only. Checkout and payments are not connected.
+                Your cart stays saved on this browser.
+            </p>
+
+
+            <button class="button button-primary checkout-button" id="checkout-button" type="button">
+                Checkout
+                <span aria-hidden="true">↗</span>
+            </button>
+
+        </div>
+
+    </aside>
+
+    <div class="modal-backdrop" id="checkout-modal" hidden>
+
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+
+            <div class="modal-header">
+
+                <div>
+
+                    <p class="eyebrow">
+                        COMPLETE TRANSACTION
+                    </p>
+
+                    <h2 id="checkout-title">
+                        Place your order
+                    </h2>
+
+                </div>
+
+                <button class="icon-button" id="close-checkout" type="button" aria-label="Close checkout">
+                    ×
+                </button>
+
+            </div>
+
+
+            <form id="checkout-form" novalidate>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="customer-name">
+                            Full Name *
+                        </label>
+
+                        <input type="text" id="customer-name" name="customerName" required minlength="2"
+                            autocomplete="name">
+
+                        <small class="field-error" id="customer-name-error"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customer-email">
+                            Email *
+                        </label>
+
+                        <input type="email" id="customer-email" name="email" required autocomplete="email">
+
+                        <small class="field-error" id="customer-email-error"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customer-phone">
+                            Phone Number *
+                        </label>
+
+                        <input type="tel" id="customer-phone" name="phone" required minlength="10" autocomplete="tel">
+
+                        <small class="field-error" id="customer-phone-error"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customer-city">
+                            City *
+                        </label>
+
+                        <input type="text" id="customer-city" name="city" required autocomplete="address-level2">
+
+                        <small class="field-error" id="customer-city-error"></small>
+
+                    </div>
+
+
+                    <div class="form-group form-full">
+
+                        <label for="customer-address">
+                            Delivery Address *
+                        </label>
+
+                        <textarea id="customer-address" name="address" rows="3" required minlength="5"
+                            autocomplete="street-address"></textarea>
+
+                        <small class="field-error" id="customer-address-error"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="customer-postal">
+                            Postal Code *
+                        </label>
+
+                        <input type="text" id="customer-postal" name="postalCode" required minlength="4">
+
+                        <small class="field-error" id="customer-postal-error"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="payment-method">
+                            Payment Method *
+                        </label>
+
+                        <select id="payment-method" name="paymentMethod" required>
+
+                            <option value="">
+                                Select payment method
+                            </option>
+
+                            <option value="Cash on Delivery">
+                                Cash on Delivery
+                            </option>
+
+                            <option value="GCash (Demo)">
+                                GCash (Demo)
+                            </option>
+
+                            <option value="Card (Demo)">
+                                Card (Demo)
+                            </option>
+
+                        </select>
+
+                        <small class="field-error" id="customer-payment-error"></small>
+
+                    </div>
+
+
+                    <div class="form-group form-full">
+
+                        <label for="order-notes">
+                            Order Notes
+                        </label>
+
+                        <textarea id="order-notes" name="notes" rows="3" placeholder="Optional notes..."></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <div class="checkout-summary">
+
+                    <h3>
+                        Order Summary
+                    </h3>
+
+                    <div id="checkout-summary-items"></div>
+
+                    <div class="summary-line">
+                        <span>Subtotal</span>
+                        <strong id="checkout-subtotal">
+                            PHP 0
+                        </strong>
+                    </div>
+
+                    <div class="summary-line">
+                        <span>Delivery</span>
+                        <strong id="checkout-delivery">
+                            PHP 0
+                        </strong>
+                    </div>
+
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <strong id="checkout-total">
+                            PHP 0
+                        </strong>
+                    </div>
+
+                </div>
+
+
+                <label class="checkbox-label">
+
+                    <input type="checkbox" id="terms-checkbox" required>
+
+                    <span>
+                        I understand that this is a simulated transaction
+                        and no real payment will be processed.
+                    </span>
+
+                </label>
+
+
+                <p class="form-message" id="checkout-form-message" role="alert"></p>
+
+
+                <div class="form-actions">
+
+                    <button type="button" class="button button-outline" id="cancel-checkout">
+                        Cancel
+                    </button>
+
+                    <button type="submit" class="button button-primary">
+                        Place Order
+                        <span aria-hidden="true">↗</span>
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <div class="modal-backdrop" id="confirmation-modal" hidden>
+
+        <div class="modal confirmation-modal" role="dialog" aria-modal="true" aria-labelledby="confirmation-title">
+
+            <div class="confirmation-icon">
+                ✓
+            </div>
+
+            <p class="eyebrow">
+                TRANSACTION SUCCESSFUL
+            </p>
+
+            <h2 id="confirmation-title">
+                Order confirmed!
+            </h2>
+
+            <p id="confirmation-text"></p>
+
+            <div class="confirmation-details">
+
+                <div>
+                    <span>Reference Number</span>
+                    <strong id="confirmation-reference"></strong>
+                </div>
+
+                <div>
+                    <span>Status</span>
+                    <strong id="confirmation-status">
+                        Pending
+                    </strong>
+                </div>
+
+                <div>
+                    <span>Total</span>
+                    <strong id="confirmation-total"></strong>
+                </div>
+
+            </div>
+
+
+            <div class="form-actions">
+
+                <button class="button button-primary" id="confirmation-close" type="button">
+                    Done
+                </button>
+
+                <a class="button button-outline" href="#records" id="view-records">
+                    View Orders
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="modal-backdrop" id="edit-order-modal" hidden>
+
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="edit-order-title">
+
+            <div class="modal-header">
+
+                <div>
+
+                    <p class="eyebrow">
+                        RECORD MANAGEMENT
+                    </p>
+
+                    <h2 id="edit-order-title">
+                        Update order
+                    </h2>
+
+                </div>
+
+                <button class="icon-button" id="close-edit-order" type="button" aria-label="Close update order">
+                    ×
+                </button>
+
+            </div>
+
+
+            <form id="edit-order-form">
+
+                <input type="hidden" id="edit-order-id">
+
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="edit-customer-name">
+                            Customer Name *
+                        </label>
+
+                        <input type="text" id="edit-customer-name" required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="edit-customer-email">
+                            Email *
+                        </label>
+
+                        <input type="email" id="edit-customer-email" required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="edit-customer-phone">
+                            Phone *
+                        </label>
+
+                        <input type="tel" id="edit-customer-phone" required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="edit-status">
+                            Order Status *
+                        </label>
+
+                        <select id="edit-status" required>
+
+                            <option value="Pending">
+                                Pending
+                            </option>
+
+                            <option value="Processing">
+                                Processing
+                            </option>
+
+                            <option value="Shipped">
+                                Shipped
+                            </option>
+
+                            <option value="Completed">
+                                Completed
+                            </option>
+
+                            <option value="Cancelled">
+                                Cancelled
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group form-full">
+
+                        <label for="edit-address">
+                            Delivery Address *
+                        </label>
+
+                        <textarea id="edit-address" rows="3" required></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-actions">
+
+                    <button type="button" class="button button-outline" id="cancel-edit-order">
+                        Cancel
+                    </button>
+
+                    <button type="submit" class="button button-primary">
+                        Save Changes
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
